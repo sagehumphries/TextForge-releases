@@ -3,12 +3,13 @@
     <channel>
         <title>TextForge</title>
         <item>
-            <title>1.5.1</title>
-            <pubDate>Sun, 29 Nov 2026 07:06:32 -0800</pubDate>
-            <sparkle:version>20261129.0705</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <title>1.6.0</title>
+            <pubDate>Tue, 08 Dec 2026 12:10:01 -0800</pubDate>
+            <sparkle:version>20261208.1208</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/sagehumphries/TextForge-releases/releases/download/v1.5.1/TextForge-1.5.1.zip" length="4366647" type="application/octet-stream" sparkle:edSignature="8pJWc/p8WDkXcHX4b34H9XH9xFGmOd2yrnHbV4KLxXD/L1GD6+uiLF6AuLQtkcjNpfLmYwgBfTXNrjtqaehXAQ=="/>
+            <enclosure url="https://github.com/sagehumphries/TextForge-releases/releases/download/v1.6.0/TextForge-1.6.0.zip" length="4409433" type="application/octet-stream" sparkle:edSignature="1H18s9qc90JadGnKrmryKMGQKF9Fo97qYJYYtMOv8KwChtLHulOVSMdllJcz8QWxuN4aAYxpiH/GzYEJAb33Cw=="/>
+            <sparkle:criticalUpdate></sparkle:criticalUpdate>
         </item>
     </channel>
 </rss>
